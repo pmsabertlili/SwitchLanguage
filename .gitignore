@@ -131,3 +131,5 @@ fastlane/screenshots
 
 
 # End of https://www.gitignore.io/api/macos,swift,xcode,fastlane,cocoapods
+config.bat
+node_modules
